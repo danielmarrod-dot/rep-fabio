@@ -1,0 +1,39 @@
+.resaltar{
+    background-color:yellow;
+}
+.resaltar_pero_distinto{
+    color:rgb(255, 151, 33);
+}
+table{
+    border-collapse: collapse;
+    text-align: center;
+}
+td,th{
+    border: 1px solid black;
+}
+th{
+    background-color: rgb(196, 196, 196);
+    font-weight: bold;
+}
+.celda_especial{
+    background-color: rgb(196, 196, 196);
+    font-weight: bold;
+}
+a{  
+    text-decoration: none;
+    color:rgb(49, 113, 250);
+    font-weight:bold;
+}
+h1{
+    margin-left:45%;
+    color:rgb(49, 113, 250);
+    font-weight:bold;
+}
+.p_main{
+font-weight:bold;
+    margin-left:44%;
+}
+.p_second{
+font-weight:bold;
+    margin-left:45.5%;
+}
